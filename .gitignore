@@ -1,0 +1,9 @@
+# binaries
+*.exe
+*.out
+
+# environment files (passwords, secrets)
+.env
+
+# Go specific
+vendor/
